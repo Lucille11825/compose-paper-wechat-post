@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文公众号精编"
+  short_description: "将城市研究论文制作成统一排版的专业文献分享 Word 与 PDF"
+  default_prompt: "使用 $compose-paper-wechat-post 将我提供的论文 PDF 制作成面向专家学者的文献分享 Word 和 PDF。"
